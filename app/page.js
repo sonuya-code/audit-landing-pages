@@ -4,6 +4,7 @@
 //  Performance targets: Lighthouse 90+ · CWV green
 // ─────────────────────────────────────────────────────────────
 
+
 // ─── Data ────────────────────────────────────────────────────
 
 const PROBLEMS = [
@@ -159,9 +160,9 @@ export default function Page() {
               aria-hidden="true"
               className="flex h-7 w-7 items-center justify-center rounded-md bg-indigo-600 text-white text-xs font-bold"
             >
-              LA
+              GA
             </span>
-            <span className="text-lg font-bold tracking-tight text-gray-900">AuditLab</span>
+            <span className="text-lg font-bold tracking-tight text-gray-900">getsaasaudit</span>
           </div>
 
           {/* Nav CTA */}
@@ -389,6 +390,61 @@ export default function Page() {
         </section>
 
         {/* ══════════════════════════════════════════════
+            LOOM EXAMPLE VIDEO
+        ══════════════════════════════════════════════ */}
+        <section
+          aria-labelledby="loom-heading"
+          className="px-4 py-20 sm:px-6 lg:px-8"
+        >
+          <div className="mx-auto max-w-3xl">
+            <h2
+              id="loom-heading"
+              className="mb-8 text-center text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl"
+            >
+              Here&apos;s an example of what you&apos;ll receive:
+            </h2>
+            <div className="overflow-hidden rounded-xl border border-gray-100 shadow-sm">
+              <iframe
+                src="https://www.loom.com/embed/2330ccce93f448b7baf490ac7888ce4e"
+                allowFullScreen
+                style={{ width: '100%', height: '400px', border: 0 }}
+                title="Audit example video"
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* ══════════════════════════════════════════════
+            FOUNDER
+        ══════════════════════════════════════════════ */}
+        <section
+          aria-labelledby="founder-heading"
+          className="bg-gray-50 px-4 py-20 sm:px-6 lg:px-8"
+        >
+          <div className="mx-auto max-w-md text-center">
+            <img
+              src="/founder.jpg"
+              alt="Sonu Yadav"
+              width={400}
+              height={400}
+              className="mx-auto mb-7 h-[400px] w-[400px] rounded-full object-cover"
+            />
+            <h2
+              id="founder-heading"
+              className="mb-3 text-2xl font-bold text-gray-900"
+            >
+              Sonu Yadav
+            </h2>
+            <p className="mb-3 text-lg leading-relaxed text-gray-600">
+              Frontend Developer helping businesses stop losing customers to slow websites
+            </p>
+            <p className="text-base text-gray-400">
+              Based in Janakpur — working with businesses worldwide
+            </p>
+          </div>
+        </section>
+
+        {/* ══════════════════════════════════════════════
             CTA SECTION + FORM — the conversion money shot
         ══════════════════════════════════════════════ */}
         <section
@@ -500,13 +556,13 @@ export default function Page() {
               aria-hidden="true"
               className="flex h-6 w-6 items-center justify-center rounded bg-indigo-500 text-white text-xs font-bold"
             >
-              LA
+              GA
             </span>
-            <span className="font-bold text-white">AuditLab</span>
+            <span className="font-bold text-white">getsaasaudit</span>
           </div>
 
           <p className="text-center text-sm text-gray-400">
-            © {new Date().getFullYear()} AuditLab · Free SaaS performance &amp; UX audits.
+            © {new Date().getFullYear()} getsaasaudit · Free SaaS performance &amp; UX audits.
           </p>
 
           {/* Footer links */}
